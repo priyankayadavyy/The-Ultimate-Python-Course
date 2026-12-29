@@ -1,4 +1,4 @@
-name = "Harry"
+name = "Priyanka"
 
 print(name[0:3])
 
