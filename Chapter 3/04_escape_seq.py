@@ -1,4 +1,4 @@
-a = 'Harry is a good boy\nbut not a bad \'boy\''
+a = 'Priyanka is a good girl\nbut not a bad \'girl\''
 
 
 print(a)
