@@ -1,3 +1,3 @@
-name = "Priyanka is a good  boy and  "
+name = "Priyanka is a good  girl and  "
 
 print(name.find("  "))
