@@ -1,4 +1,4 @@
-friends = ["Apple", "Orange", 5, 345.06, False, "Aakashi", "Rohan"]
+friends = ["Apple", "Orange", 5, 345.06, False, "Aakashi", "Rohani"]
 
 print(friends[0])
 friends[0] = "Grapes" # Unlike Strings lists are mutable
